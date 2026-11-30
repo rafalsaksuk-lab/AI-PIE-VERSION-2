@@ -1,0 +1,206 @@
+{
+  "sequence": 17,
+  "type": "completed_session",
+  "previous_record": "0016-2026-11-27.json",
+  "session": "2026-11-30",
+  "observed_at": "2026-11-30T23:26:56Z",
+  "completed_session_count": 17,
+  "next_execution_session": "2026-12-01",
+  "next_execution_open_at": "2026-12-01T14:30:00Z",
+  "source_snapshot": "sources/2026-11-30.json",
+  "signals": {
+    "CRDO": {
+      "close": 120.43,
+      "sma50": 162.708,
+      "target_invested": false
+    },
+    "ALAB": {
+      "close": 219.25,
+      "sma50": 278.29340000000013,
+      "target_invested": false
+    },
+    "COHR": {
+      "close": 242.64,
+      "sma50": 248.81060000000002,
+      "target_invested": false
+    },
+    "CDNS": {
+      "close": 306.92,
+      "sma50": 324.4862999999999,
+      "target_invested": false
+    },
+    "SNPS": {
+      "close": 427.39,
+      "sma50": 452.4598,
+      "target_invested": false
+    },
+    "FN": {
+      "close": 326.07,
+      "sma50": 370.89619999999996,
+      "target_invested": false
+    },
+    "PLTR": {
+      "close": 168.39,
+      "sma50": 182.2722,
+      "target_invested": false
+    },
+    "POET": {
+      "close": 4.04,
+      "sma50": 5.806399999999999,
+      "target_invested": false
+    }
+  },
+  "portfolios": {
+    "original_sma50": {
+      "initial_usd": 1000,
+      "value_usd": 985.3901659925353,
+      "profit_usd": -14.609834007464656,
+      "peak_usd": 1003.2242784708612,
+      "max_drawdown_pct": 1.777679514047359,
+      "costs_usd": 0.9766978660800804,
+      "trade_count": 8,
+      "sleeves": {
+        "CRDO": {
+          "cash": 125,
+          "shares": 0,
+          "costs_usd": 0,
+          "close": 120.43,
+          "value_usd": 125
+        },
+        "ALAB": {
+          "cash": 125,
+          "shares": 0,
+          "costs_usd": 0,
+          "close": 219.25,
+          "value_usd": 125
+        },
+        "COHR": {
+          "cash": 125,
+          "shares": 0,
+          "costs_usd": 0,
+          "close": 242.64,
+          "value_usd": 125
+        },
+        "CDNS": {
+          "cash": 115.77877856988002,
+          "shares": 0,
+          "costs_usd": 0.4852036768596898,
+          "close": 306.92,
+          "value_usd": 115.77877856988002
+        },
+        "SNPS": {
+          "cash": 119.61138742265531,
+          "shares": 0,
+          "costs_usd": 0.4914941892203904,
+          "close": 427.39,
+          "value_usd": 119.61138742265531
+        },
+        "FN": {
+          "cash": 125,
+          "shares": 0,
+          "costs_usd": 0,
+          "close": 326.07,
+          "value_usd": 125
+        },
+        "PLTR": {
+          "cash": 125,
+          "shares": 0,
+          "costs_usd": 0,
+          "close": 168.39,
+          "value_usd": 125
+        },
+        "POET": {
+          "cash": 125,
+          "shares": 0,
+          "costs_usd": 0,
+          "close": 4.04,
+          "value_usd": 125
+        }
+      },
+      "fills": [],
+      "pending_actions": []
+    },
+    "buy_and_hold": {
+      "initial_usd": 1000,
+      "value_usd": 1006.0790583500842,
+      "profit_usd": 6.07905835008421,
+      "peak_usd": 1106.762518405211,
+      "max_drawdown_pct": 22.62615256934999,
+      "costs_usd": 0.999000999000999,
+      "trade_count": 8,
+      "sleeves": {
+        "CRDO": {
+          "cash": 0,
+          "shares": 0.961317358545996,
+          "costs_usd": 0.12487512487512488,
+          "close": 120.43,
+          "value_usd": 115.7714494896943
+        },
+        "ALAB": {
+          "cash": 0,
+          "shares": 0.5906774744578066,
+          "costs_usd": 0.1248751248751249,
+          "close": 219.25,
+          "value_usd": 129.5060362748741
+        },
+        "COHR": {
+          "cash": 0,
+          "shares": 0.6768116033447598,
+          "costs_usd": 0.1248751248751249,
+          "close": 242.64,
+          "value_usd": 164.2215674355725
+        },
+        "CDNS": {
+          "cash": 0,
+          "shares": 0.3877627775280241,
+          "costs_usd": 0.1248751248751249,
+          "close": 306.92,
+          "value_usd": 119.01215167890118
+        },
+        "SNPS": {
+          "cash": 0,
+          "shares": 0.27472857146813234,
+          "costs_usd": 0.12487512487512488,
+          "close": 427.39,
+          "value_usd": 117.41624415976509
+        },
+        "FN": {
+          "cash": 0,
+          "shares": 0.38781094681715805,
+          "costs_usd": 0.1248751248751249,
+          "close": 326.07,
+          "value_usd": 126.45351542867073
+        },
+        "PLTR": {
+          "cash": 0,
+          "shares": 0.7490335295271864,
+          "costs_usd": 0.12487512487512488,
+          "close": 168.39,
+          "value_usd": 126.1297560370829
+        },
+        "POET": {
+          "cash": 0,
+          "shares": 26.62582619938697,
+          "costs_usd": 0.12487512487512491,
+          "close": 4.04,
+          "value_usd": 107.56833784552336
+        }
+      },
+      "fills": [],
+      "pending_actions": []
+    }
+  },
+  "data_failures": [],
+  "missing_signal_sessions": [],
+  "checks": {
+    "all_8_symbols": true,
+    "calendar_sessions_per_symbol": 71,
+    "complete_sma_sessions": 50,
+    "prior_ohlc_unchanged": true,
+    "corporate_actions_returned": 0,
+    "adjustment_basis": "raw; no reported corporate actions over lookback",
+    "prospective_next_open": true
+  },
+  "status": "active",
+  "review_at_completed_sessions": 20
+}
