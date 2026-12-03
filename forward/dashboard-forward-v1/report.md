@@ -1,14 +1,18 @@
 # USD dashboard forward paper comparison
 
-Simulation only. Session 2026-12-02; observed 2026-12-02T23:28:17Z. Completed sessions: 19/20. Status: active.
+Simulation only. Session 2026-12-03; observed 2026-12-03T23:09:50Z. Completed sessions: 20/20. Status: paused_after_review.
 
 | Strategy | Value USD | Profit USD | Max drawdown | Trades | Costs USD |
 |---|---:|---:|---:|---:|---:|
-| original_sma50 | 985.39 | -14.61 | 1.78% | 8 | 0.98 |
-| buy_and_hold | 1042.50 | 42.50 | 22.63% | 8 | 1.00 |
+| original_sma50 | 986.48 | -13.52 | 1.78% | 10 | 1.23 |
+| buy_and_hold | 1058.74 | 58.74 | 22.63% | 8 | 1.00 |
 
-No fills on December 1 or 2. Pending strategy buys: COHR and PLTR at December 3 regular open, 14:30 UTC; other six sleeves remain cash. Benchmark retains all eight positions.
+Fills: strategy bought 0.4722962363 COHR at $264.40 and 0.6796849905 PLTR at $183.725, from targets committed December 2 before today's open. Each buy cost $0.124875. No benchmark fills. No pending actions: experiment paused at checkpoint, without liquidation.
 
-December 1 was valued late, without creating a retrospective signal. Missing signal sessions: 2026-12-01. December 2 exposures were carried unchanged. Today's new targets are prospective only.
+## 20-session review
 
-SIP daily bars: 73 matching calendar sessions per symbol; latest 50 used for SMA. Prior OHLC unchanged; no reported corporate actions over lookback. Raw adjustment basis retained. Initial USD1000 included in drawdown. Review and pause after session 20; no rule tuning. Short sample is not proof of an edge.
+Strategy return -1.35%; benchmark +5.87%; strategy lagged by 7.23 percentage points while maximum drawdown was 1.78% versus 22.63%. Initial USD1000 included in drawdown. The strategy's cash exposure reduced participation in market moves. This short portfolio-specific sample, including one missed signal session (December 1), does not establish an edge. No rule tuning. GBP experiment continues.
+
+Closing SMA calculations are retained for audit only. COHR above SMA50; PLTR below SMA50. No December 4 execution is queued because the experiment is paused.
+
+All eight symbols: 74 calendar-matching SIP daily bars, latest 50 complete closes used. Prior OHLC unchanged; no reported corporate actions over lookback; raw adjustment basis retained. No new data failures. December 1 signal was not backfilled.
